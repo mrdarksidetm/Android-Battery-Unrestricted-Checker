@@ -3,10 +3,10 @@
   <h1>Android Battery Unrestricted Checker (ABUC)</h1>
 
 <p align="center">
-  <a href="https://github.com/junksidetm/Android-Battery-Unrestricted-Checker"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
+  <a href="https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
   <a href="https://codeberg.org/mrdarksidetm/Android-Battery-Unrestricted-Checker"><img src="https://img.shields.io/badge/Codeberg-Mirror-2185d0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg Mirror" /></a>
   <a href="https://gitlab.com/mrdarksidetm/Android-Battery-Unrestricted-Checker"><img src="https://img.shields.io/badge/GitLab-Mirror-fc6d26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab Mirror" /></a>
-  <a href="https://github.com/junksidetm/Android-Battery-Unrestricted-Checker/actions/workflows/build.yml"><img src="https://github.com/junksidetm/Android-Battery-Unrestricted-Checker/actions/workflows/build.yml/badge.svg" alt="CI Status" /></a>
+  <a href="https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker/actions/workflows/build.yml"><img src="https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker/actions/workflows/build.yml/badge.svg" alt="CI Status" /></a>
   <a href="https://github.com/RikkaApps/Shizuku"><img src="https://img.shields.io/badge/Bridge-Shizuku_%26_Shevery-7C4DFF?style=flat-square" alt="Shizuku & Shevery" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square" alt="License" /></a>
 </div>
@@ -24,17 +24,17 @@ There are many OEMs and their skins, even the most basic Google Pixel OS that i 
 Download the pure production-signed `.apk` directly to your phone without extracting zip files:
 
 <p align="center">
-  <a href="https://github.com/junksidetm/Android-Battery-Unrestricted-Checker/releases/latest/download/Android-Battery-Unrestricted-Checker-universal.apk" target="_blank">
+  <a href="https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker/releases/latest/download/Android-Battery-Unrestricted-Checker-universal.apk" target="_blank">
     <img src="assets/images/Direct%20Link%20Frame%20Badge.svg" height="96" alt="Direct APK Download" />
   </a>
 </p>
 
 <p align="center">
-  <a href="http://apps.obtainium.imranr.dev/redirect.html?r=obtainium://app/%7B%22id%22%3A%22com.unrestricted.batterychecker%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjunksidetm%2FAndroid-Battery-Unrestricted-Checker%22%2C%22author%22%3A%22mrdarksidetm%22%2C%22name%22%3A%22Battery%20Mode%20Checker%22%2C%22preferredApkIndex%22%3A0%7D" target="_blank">
+  <a href="http://apps.obtainium.imranr.dev/redirect.html?r=obtainium://app/%7B%22id%22%3A%22com.unrestricted.batterychecker%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fmrdarksidetm%2FAndroid-Battery-Unrestricted-Checker%22%2C%22author%22%3A%22mrdarksidetm%22%2C%22name%22%3A%22Battery%20Mode%20Checker%22%2C%22preferredApkIndex%22%3A0%7D" target="_blank">
     <img src="assets/images/obtanium-badge.png" height="84" alt="Obtainium Badge" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/junksidetm/Android-Battery-Unrestricted-Checker/releases/latest" target="_blank">
+  <a href="https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker/releases/latest" target="_blank">
     <img src="assets/images/github-badge.png" height="84" alt="GitHub Releases Badge" />
   </a>
 </p>
@@ -85,7 +85,7 @@ In modern Android, battery optimization settings are buried deep within each ind
 
 ## 👤 Developer & Philosophy
 
-Built with ❤️ by **Abhijeet Yadav** ([@junksidetm](https://github.com/junksidetm)).
+Built with ❤️ by **Abhijeet Yadav** ([@mrdarksidetm](https://github.com/mrdarksidetm)).
 
 This application adheres to the **Single-Purpose Utility Philosophy**: it is engineered to do one specific job with uncompromising precision, maximum performance, and zero bloat. Because its scope is tightly bounded, it requires no perpetual updates or tracking.
 
@@ -93,7 +93,7 @@ This application adheres to the **Single-Purpose Utility Philosophy**: it is eng
 
 ## 🌐 Source Mirrors
 
-- **Main (GitHub)**: [github.com/junksidetm/Android-Battery-Unrestricted-Checker](https://github.com/junksidetm/Android-Battery-Unrestricted-Checker)
+- **Main (GitHub)**: [github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker](https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker)
 - **Mirror (Codeberg)**: [codeberg.org/mrdarksidetm/Android-Battery-Unrestricted-Checker](https://codeberg.org/mrdarksidetm/Android-Battery-Unrestricted-Checker)
 - **Mirror (GitLab)**: [gitlab.com/mrdarksidetm/Android-Battery-Unrestricted-Checker](https://gitlab.com/mrdarksidetm/Android-Battery-Unrestricted-Checker)
 
@@ -106,8 +106,8 @@ This project is licensed under the [Apache License 2.0](LICENSE).
 ---
 
 <div align="center">
-<a href="https://github.com/junksidetm/junksidetm.github.io">
-  <img src="https://raw.githubusercontent.com/junksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
+<a href="https://github.com/mrdarksidetm/mrdarksidetm.github.io">
+  <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
 <br><br>
 <sub>
 <p>This repository is a part of `"Codeium"`. A part of Darkside Studio.

@@ -393,7 +393,7 @@ fun AboutScreen(
                                 )
                             },
                             colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                            modifier = Modifier.clickable { openUrl("https://github.com/junksidetm/Android-Battery-Unrestricted-Checker") }
+                            modifier = Modifier.clickable { openUrl("https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker") }
                         )
 
                         Row(
@@ -403,7 +403,7 @@ fun AboutScreen(
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
                             Surface(
-                                onClick = { openUrl("https://github.com/junksidetm/Android-Battery-Unrestricted-Checker") },
+                                onClick = { openUrl("https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker") },
                                 shape = RoundedCornerShape(100),
                                 color = MaterialTheme.colorScheme.surfaceContainerHighest,
                                 modifier = Modifier.weight(1f)
@@ -472,7 +472,7 @@ fun AboutScreen(
                         trailingContent = { Icon(Icons.AutoMirrored.Rounded.ArrowForwardIos, contentDescription = null, modifier = Modifier.size(14.dp)) },
                         index = 0,
                         count = 4,
-                        onClick = { openUrl("https://github.com/junksidetm/Android-Battery-Unrestricted-Checker/releases/latest") }
+                        onClick = { openUrl("https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker/releases/latest") }
                     )
 
                     JuneSettingsTile(
@@ -482,7 +482,7 @@ fun AboutScreen(
                         trailingContent = { Icon(Icons.AutoMirrored.Rounded.ArrowForwardIos, contentDescription = null, modifier = Modifier.size(14.dp)) },
                         index = 1,
                         count = 4,
-                        onClick = { openUrl("https://github.com/junksidetm/Android-Battery-Unrestricted-Checker") }
+                        onClick = { openUrl("https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker") }
                     )
 
                     JuneSettingsTile(
@@ -596,7 +596,7 @@ fun AboutScreen(
                                 Version 2.0, January 2004
                              http://www.apache.org/licenses/
 
-        Copyright 2026 Abhijeet Yadav / junksidetm
+        Copyright 2026 Abhijeet Yadav / mrdarksidetm
 
         Licensed under the Apache License, Version 2.0 (the "License");
         you may not use this file except in compliance with the License.
